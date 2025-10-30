@@ -1,0 +1,13 @@
+com\example\demoproyect\core\plan\MovePlanner.class
+com\example\demoproyect\core\model\Classification.class
+com\example\demoproyect\core\model\ScanResult.class
+com\example\demoproyect\core\model\SourceClass.class
+com\example\demoproyect\core\refactor\RefactorEngine.class
+com\example\demoproyect\core\ProjectScanner.class
+com\example\demoproyect\core\ai\AiClient.class
+com\example\demoproyect\core\Classifier.class
+com\example\demoproyect\core\plan\MovePlanner$1.class
+com\example\demoproyect\core\model\TargetLayer.class
+com\example\demoproyect\core\heuristics\HeuristicClassifier.class
+com\example\demoproyect\cli\Main.class
+com\example\demoproyect\core\model\MovePlan.class
